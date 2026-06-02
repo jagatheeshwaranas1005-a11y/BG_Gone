@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="BG Gone - Offline AI Background Removal" />
+    <meta name="theme-color" content="#1f1633" />
+    <link rel="icon" type="image/png" href="J-icon.png" />
+    <link rel="apple-touch-icon" href="J-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>BG Gone — AI Background Removal</title>
+    <script type="module" crossorigin src="./assets/index-CXRf3nYW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B3wPhz67.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
